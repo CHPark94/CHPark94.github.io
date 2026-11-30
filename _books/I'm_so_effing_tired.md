@@ -7,9 +7,9 @@ cover: assets/img/book_covers/I'm_so_effing_tired.jpg
 isbn: 9780358446422
 categories: Health Fitness Diets Weight_Loss Detoxes Cleanses
 buy_link: https://a.co/d/0er8g4y2
-date: 2026-07-14T00:00:00.000Z
-started: 2026-01-14T00:00:00.000Z
-finished: 2026-04-14T00:00:00.000Z
+date: 2026-07-14
+started: 2026-01-14
+finished: 2026-04-14
 released: 2021
 stars: 5
 status: Finished

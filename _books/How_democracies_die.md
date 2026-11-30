@@ -6,7 +6,7 @@ cover: assets/img/book_covers/How_democracies_die.jpg
 isbn: 9781524762933
 categories: Politics
 buy_link: https://www.amazon.com/How-Democracies-Die-Steven-Levitsky/dp/1524762938
-date: 2026-02-28T00:00:00.000Z
+date: 2026-02-28
 started: 2026-06-19
 finished: 2026-10-19
 released: 2018
