@@ -11,6 +11,6 @@ date: 2026-11-30
 started: 2026-11-30
 finished:
 released: 1919
-stars: 
+stars:
 status: Reading
 ---
