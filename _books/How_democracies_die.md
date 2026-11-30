@@ -10,7 +10,7 @@ date: 2026-02-28T00:00:00.000Z
 started: 2026-06-19
 finished: 2026-10-19
 released: 2018
-stars:
+stars: 4
 status: Finished
 ---
 

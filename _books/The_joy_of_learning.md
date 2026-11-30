@@ -21,3 +21,7 @@ status: Finished
 1970년 복소 다양체의 특이점에 관한 연구로 필드상 수상, 일본 문화 훈장 수상. 하버드 대학과 교토 대학 교수로 재직하며 교토 대학 수리해(數理解) 연구소장 역임. 교토 대학 명예 교수. 하버드 대학 명예 교수. 수리과학진흥회 이사장.
 
 Heisuke Hironaka (広中 平祐, Hironaka Heisuke; April 9, 1931 – March 18, 2026) was a Japanese mathematician who was awarded the Fields Medal in 1970 for his contributions to algebraic geometry.
+
+What an honorable man. I deeply admire Prof. Hironaka's thoughts on what it takes to be a scholar. The story of how he decided to become a teacher will always stay with me.
+
+Rest in peace (April 9, 1931 – March 18, 2026)
